@@ -1,0 +1,92 @@
+/* Regla 60-30-10: 60% fondo claro (#f4f7f9), 30% azul médico (#1e40af), 10% acento (#e11d48) */
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+  font-family: system-ui, -apple-system, sans-serif;
+}
+
+body {
+  background-color: #f4f7f9;
+  color: #1f2937;
+}
+
+.navbar {
+  background-color: #1e40af;
+  color: white;
+  padding: 1rem 2rem;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.navbar a {
+  color: white;
+  text-decoration: none;
+  margin-left: 1.2rem;
+  font-weight: 500;
+}
+
+.contenedor {
+  max-width: 600px;
+  margin: 2.5rem auto;
+  padding: 0 1rem;
+}
+
+.tarjeta-estado, .tarjeta-confirmacion {
+  background: white;
+  padding: 2rem;
+  border-radius: 12px;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.08);
+  text-align: center;
+  margin-bottom: 1.5rem;
+}
+
+.tiempo {
+  font-size: 3rem;
+  font-weight: bold;
+  color: #1e40af;
+  margin: 0.5rem 0;
+}
+
+.badge {
+  display: inline-block;
+  background: #dbeafe;
+  color: #1e40af;
+  padding: 0.3rem 0.8rem;
+  border-radius: 20px;
+  font-size: 0.9rem;
+  margin-bottom: 1.5rem;
+}
+
+.btn-principal {
+  display: block;
+  width: 100%;
+  background-color: #e11d48;
+  color: white;
+  border: none;
+  padding: 0.9rem;
+  font-size: 1.1rem;
+  font-weight: bold;
+  border-radius: 8px;
+  cursor: pointer;
+}
+
+.btn-principal:hover {
+  background-color: #be123c;
+}
+
+.oculto {
+  display: none;
+}
+
+/* Adaptación Responsive para móviles */
+@media (max-width: 768px) {
+  .navbar {
+    flex-direction: column;
+    gap: 0.8rem;
+  }
+  .navbar a {
+    margin: 0 0.6rem;
+  }
+}

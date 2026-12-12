@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>MedCampus - Tópico Universitario</title>
+  <link rel="stylesheet" href="estilos.css">
+</head>
+<body>
+  <header class="navbar">
+    <h1>MedCampus</h1>
+    <nav>
+      <a href="#inicio">Inicio</a>
+      <a href="#consultar">Consultar</a>
+      <a href="#citas">Mis Citas</a>
+    </nav>
+  </header>
+
+  <main id="inicio" class="contenedor">
+    <section class="tarjeta-estado">
+      <h2>Tiempo de espera estimado hoy</h2>
+      <p class="tiempo">12 min</p>
+      <span class="badge">Saturación actual: Media</span>
+      <button id="btn-turno" class="btn-principal">Pedir turno ahora</button>
+    </section>
+
+    <section id="confirmacion" class="tarjeta-confirmacion oculto">
+      <h3>¡Turno Confirmado!</h3>
+      <p>Código de atención: <strong>#T-042</strong></p>
+      <p>Acércate al tópico en 10 minutos.</p>
+    </section>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>
